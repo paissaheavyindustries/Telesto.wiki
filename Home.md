@@ -12,6 +12,8 @@ You will find the plugin in my Dalamud plugin repository at https://github.com/p
 
 ## Documentation
 
+For documentation on how to interact with Telesto, please head over to [[Telesto documentation]].
+
 ## Support / Discord
 
 There's a publicly available Discord server for announcements, suggestions, and questions - feel free to join at:
