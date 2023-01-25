@@ -169,7 +169,7 @@ Prints a message in chat log. Properties:
 
 Example: `{ "version": 1, "id": 123456, "type": "PrintMessage", "payload": { "message": "hello world" } }`
 
-### PrintError`
+### PrintError
 
 Prints an error message in chat log. Properties:
 
@@ -187,7 +187,13 @@ Example: `{ "version": 1, "id": 123456, "type": "ExecuteCommand", "payload": { "
 
 ### OpenMap
 
-Opens a map and sets a flag marker.  `coords` can be either `world` for ingame coords or `raw` for raw map coordinates.
+Opens a map and sets a flag marker. Properties:
+
+`coords`: Is either `raw` for specifying raw coordinate data, or `world` for human-readable in-game coordinate data  
+`territory`: Id of the territory for the map link  
+`map`: Id of the map for the map link  
+`x`: X coordinate of the map link  
+`y`: Y coordinate of the map link  
 
 Example: `{ "version": 1, "id": 123456, "type": "OpenMap", "payload": { "territory": 160, "map": 108, "coords": "world", "x": 12, "y": 12 } }`
 
