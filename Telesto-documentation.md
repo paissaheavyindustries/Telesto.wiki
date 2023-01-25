@@ -163,7 +163,7 @@ Telesto telegrams are JSON, and the general form is `{ "version": 1, "id": x, "t
 
 Coordinates can refer to positions on the screen, the world, in-game objects, etc. The coordinate specification is as follows:
 
-## Referring to a position in screen space
+### Referring to a position in screen space
 
 Properties:
 
@@ -172,7 +172,7 @@ Properties:
 
 `{ "coords": "screen", "x": "200", "y": "100" }`
 
-## Referring to a position in game world
+### Referring to a position in game world
 
 Properties:
 
@@ -182,7 +182,7 @@ Properties:
 
 `{ "coords": "world", "x": "34", "y": "65.9", "z": "-118" }`
 
-## Referring to an ingame entity
+### Referring to an ingame entity
 
 Properties:
 
@@ -192,7 +192,7 @@ Properties:
 `{ "coords": "entity", "id": "1234ABFD" }`  
 `{ "coords": "entity", "name": "Summoning Bell" }`  
 
-## Referring to another doodle
+### Referring to another doodle
 
 Properties:
 
@@ -201,7 +201,7 @@ Properties:
 `{ "coords": "doodle", "name": "My cute waymark doodle" }`  
 `{ "coords": "doodle", "name": "My cute line doodle/start" }`  
 
-## Referring to an ingame waymark
+### Referring to an ingame waymark
 
 Properties:
 
