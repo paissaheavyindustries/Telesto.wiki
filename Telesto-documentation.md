@@ -14,6 +14,8 @@ Current documentation version: v0.9.8.1
   * [Final Fantasy XIV specific special variables](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#final-fantasy-xiv-specific-special-variables)
 
 * [Telegram specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#telegram-specification)
+* [Coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification)
+* [Doodle specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#doodle-specification)
 
 # Reference
 
