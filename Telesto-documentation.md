@@ -157,6 +157,56 @@ Telesto telegrams are JSON, and the general form is `{ "version": 1, "id": x, "t
 * y is the telegram type
 * z is the payload relevant to the telegram (telegrams have their own individual payload specifications)
 
+## Telegram types
+
+These are the telegrams currently available in Telesto:
+
+### PrintMessage
+
+Prints a message in chat log.
+
+Example: `{ "version": 1, "id": 123456, "type": "PrintMessage", "payload": { "message": "hello world" } }`
+
+### PrintError`
+
+Prints an error message in chat log.
+
+Example: `{ "version": 1, "id": 123456, "type": "PrintError", "payload": { "message": "hello world" } }`
+
+### ExecuteCommand
+
+Executes an ingame command.
+
+Example: `{ "version": 1, "id": 123456, "type": "ExecuteCommand", "payload": { "command": "/mk attack1 <1>" } }`
+
+### OpenMap
+
+Opens a map and sets a flag marker. `coords` can be either `world` for ingame coords or `raw` for raw map coordinates.
+
+Example: `{ "version": 1, "id": 123456, "type": "OpenMap", "payload": { "territory": 160, "map": 108, "coords": "world", "x": 12, "y": 12 } }`
+
+### Bundle
+
+A bundle of telegrams.
+
+Example: `{ "version": 1, "id": 123456, "type": "Bundle", "payload": [ { "id": 123456, "type": "PrintMessage", "payload": { "message": "hello world" } }, { "id": 123456, "type": "ExecuteCommand", "payload": { "command": "/mk attack1 <1>" } } ] }`
+
+### EnableDoodle
+
+Enables a doodle to be rendered. Doodles are a feature that allows you to draw things on screen, and into the game world. Please refer to [[Doodle specification]] for more details.
+
+### DisableDoodle
+
+Disables a single doodle.
+
+Example: `{ "version": 1, "id": 123456, "type": "DisableDoodle", "payload": { "name": "meow3" } }`
+
+### DisableDoodleRegex
+
+Disables multiple doodles by matching their IDs with the supplied regex.
+
+Example: `{ "version": 1, "id": 123456, "type": "DisableDoodleRegex", "payload": { "regex": "meow.*" } }`
+
 # Doodle specification
 
 ## Coordinate specification
