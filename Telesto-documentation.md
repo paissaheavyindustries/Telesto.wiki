@@ -4,19 +4,19 @@ Current documentation version: v0.9.8.1
 
 # Table of Contents
 
-* [Reference](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#reference)
-  * [Expressions](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#expressions)
-  * [Arithmetic operations](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#arithmetic-operations)
-  * [Logical operators](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#logical-operators)
-  * [Numeric constants](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#numeric-constants)
-  * [Triggernometry constants](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#triggernometry-constants)
-  * [Mathematical functions](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#mathematical-functions)
-  * [String functions](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#string-functions)
-  * [Markup reference](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#markup-reference)
-  * [Special variables](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#special-variables)
-  * [Game-specific special variables](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#game-specific-special-variables)
+* [Reference](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#reference)
+  * [Expressions](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#expressions)
+  * [Arithmetic operations](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#arithmetic-operations)
+  * [Logical operators](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#logical-operators)
+  * [Numeric constants](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#numeric-constants)
+  * [Triggernometry constants](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#triggernometry-constants)
+  * [Mathematical functions](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#mathematical-functions)
+  * [String functions](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#string-functions)
+  * [Markup reference](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#markup-reference)
+  * [Special variables](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#special-variables)
+  * [Game-specific special variables](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#game-specific-special-variables)
 
-* [Questions and examples](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#questions-and-examples)
+* [Questions and examples](-https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#questions-and-examples)
 
 # Reference
 
