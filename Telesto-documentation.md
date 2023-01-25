@@ -16,7 +16,6 @@ Current documentation version: v0.9.8.1
 * [Telegram specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#telegram-specification)
 
 * [Doodle specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#doodle-specification)
-  * [Coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification)
 
 # Reference
 
