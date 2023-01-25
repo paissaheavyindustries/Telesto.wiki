@@ -241,11 +241,27 @@ Doodles are drawings you can place on the screen, either in screen space or in t
   `onzonechange`: Doodle expires when changing zone (assumed by default if `expireson` has not been explicitly defined)  
   `notloggedin`: Doodle expires when not in-game (assumed by default if `expireson` has not been explicitly defined)  
 
-## Coordinate specification
+Available doodle types are as follows:
+
+## Arrow
+
+## Beam
+
+## Circle
+
+## Line
+
+## Rectangle
+
+## Text
+
+## Waymark
+
+# Coordinate specification
 
 Doodles can have one or multiple coordinate definitions to them, and they can refer to positions on the screen, the world, in-game objects, etc. The coordinate specification is as follows:
 
-### Referring to a position in screen space
+## Referring to a position in screen space
 
 Properties:
 
@@ -254,7 +270,7 @@ Properties:
 
 Example: `{ "coords": "screen", "x": "200", "y": "100" }`
 
-### Referring to a position in the game world
+## Referring to a position in the game world
 
 Properties:
 
@@ -264,7 +280,7 @@ Properties:
 
 Example: `{ "coords": "world", "x": "34", "y": "65.9", "z": "-118" }`
 
-### Referring to an ingame entity
+## Referring to an ingame entity
 
 Properties:
 
@@ -274,7 +290,7 @@ Properties:
 Example: `{ "coords": "entity", "id": "1234ABFD" }`  
 Example: `{ "coords": "entity", "name": "Summoning Bell" }`  
 
-### Referring to another doodle
+## Referring to another doodle
 
 Properties:
 
@@ -283,7 +299,7 @@ Properties:
 Example: `{ "coords": "doodle", "name": "My cute waymark doodle" }`  
 Example: `{ "coords": "doodle", "name": "My cute line doodle/start" }`  
 
-### Referring to an ingame waymark
+## Referring to an ingame waymark
 
 Properties:
 
