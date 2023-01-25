@@ -281,9 +281,34 @@ Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "na
 
 ## Line
 
+Draws a line from one point to another. Properties:
+
+`thickness`: Line thickness, 1 by default if omitted (supports numeric expressions)  
+`start`: Start point of the line (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+`end`: End point of the line (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+
+Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow2", "type": "line", "r": "1", "g": "1", "expiresin": "5000000", "thickness": "10", "start": { "coords": "entity", "name": "Summoning Bell" }, "end": { "coords": "waymark", "name": "4" } } }`
+
 ## Rectangle
 
+Draws a rectangle where the points are opposite vertices of each other. Properties:
+
+`thickness`: Line thickness, 1 by default if omitted (supports numeric expressions)  
+`filled`: Specifies whether the circle is filled (`true`) or not (`false`, default value)  
+`pos1`: One vertex of the rectangle (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+`pos2`: Another, opposite vertex of the rectangle (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+`system`: Which coordinate system the arrow should be placed in, `screen` (default) or `world`  
+
+Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow2", "type": "rectangle", "r": "1", "g": "1", "expiresin": "5000000", "thickness": "3", "system": "world", "pos1": { "coords": "entity", "name": "Summoning Bell" }, "pos2": { "coords": "waymark", "name": "4" } } }`
+
 ## Text
+
+Draws a text string. Properties:
+
+`position`: Top left position of the text, top left aligned (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+`size`: Size of the text, 10 by default if omitted (supports numeric expressions)
+
+Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow2", "type": "text", "r": "1", "g": "1", "expiresin": "1000000", "text": "HELLO WORLD!", "size": "20", "position": { "coords": "entity", "name": "Market Board" } } }`
 
 ## Waymark
 
