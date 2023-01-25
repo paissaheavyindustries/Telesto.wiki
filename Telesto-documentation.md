@@ -162,8 +162,8 @@ Coordinates can refer to positions on the screen, the world, in-game objects, et
 
 Properties:
 
-`x`: Position from the left of the screen
-`y`: Position from the top of the screen
+`x`: Position from the left of the screen  
+`y`: Position from the top of the screen  
 
 `{ "coords": "screen", "x": "200", "y": "100" }`
 
