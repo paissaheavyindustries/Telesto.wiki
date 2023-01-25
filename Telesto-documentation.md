@@ -9,10 +9,7 @@ Current documentation version: v0.9.8.1
   * [Arithmetic operations](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#arithmetic-operations)
   * [Logical operators](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#logical-operators)
   * [Numeric constants](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#numeric-constants)
-  * [Triggernometry constants](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#triggernometry-constants)
   * [Mathematical functions](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#mathematical-functions)
-  * [String functions](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#string-functions)
-  * [Markup reference](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#markup-reference)
   * [Special variables](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#special-variables)
   * [Game-specific special variables](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#game-specific-special-variables)
 
