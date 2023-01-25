@@ -225,9 +225,25 @@ Example: `{ "version": 1, "id": 123456, "type": "DisableDoodleRegex", "payload":
 
 # Doodle specification
 
+Doodles are drawings you can place on the screen, either in screen space or in the game world. There are several properties common to all doodles:
+
+`name`: Name of the doodle, unique between all doodles. Specifying a second doodle with the same name will overwrite the first one.  
+`r`: Red component of the doodle's color, range from 0.0 to 1.0, default is 0 if omitted (supports numeric expressions)
+`g`: Green component of the doodle's color, range from 0.0 to 1.0, default is 0 if omitted (supports numeric expressions)
+`b`: Blue component of the doodle's color, range from 0.0 to 1.0, default is 0 if omitted (supports numeric expressions)
+`a`: Alpha component (opacity) of the doodle's color, range from 0.0 to 1.0, default is 1 if omitted (supports numeric expressions)
+`expiresin`: Number of milliseconds the doodle is alive, default is 5000 if omitted (also implies `expireson` = `timed` if specified)
+`expireson`: Specifies different ways for the doodle to expire:
+
+  `timed`: Assumed by default if `expiresin` has been specified
+  `ondeath`: Doodle expires on player death
+  `onwipe`: Doodle expires on full party wipe
+  `onzonechange`: Doodle expires when changing zone
+  `notloggedin`: Doodle expires when not in-game
+
 ## Coordinate specification
 
-Coordinates can refer to positions on the screen, the world, in-game objects, etc. The coordinate specification is as follows:
+Doodles can have one or multiple coordinate definitions to them, and they can refer to positions on the screen, the world, in-game objects, etc. The coordinate specification is as follows:
 
 ### Referring to a position in screen space
 
@@ -238,7 +254,7 @@ Properties:
 
 Example: `{ "coords": "screen", "x": "200", "y": "100" }`
 
-### Referring to a position in game world
+### Referring to a position in the game world
 
 Properties:
 
