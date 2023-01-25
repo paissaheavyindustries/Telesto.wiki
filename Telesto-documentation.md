@@ -205,7 +205,7 @@ Example: `{ "version": 1, "id": 123456, "type": "Bundle", "payload": [ { "id": 1
 
 ### EnableDoodle
 
-Enables a doodle to be rendered. Doodles are a feature that allows you to draw things on screen, and into the game world. Please refer to [[Doodle specification]] for more details.
+Enables a doodle to be rendered. Doodles are a feature that allows you to draw things on screen, and into the game world. Please refer to [Doodle specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#doodle-specification) for more details.
 
 ### DisableDoodle
 
