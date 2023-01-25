@@ -1,0 +1,150 @@
+This page includes documentation and examples on how to use Telesto, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some features and properties may not be available at all on older versions.
+
+Current documentation version: v0.9.8.1
+
+# Table of Contents
+
+* [Reference](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#reference)
+  * [Expressions](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#expressions)
+  * [Arithmetic operations](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#arithmetic-operations)
+  * [Logical operators](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#logical-operators)
+  * [Numeric constants](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#numeric-constants)
+  * [Triggernometry constants](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#triggernometry-constants)
+  * [Mathematical functions](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#mathematical-functions)
+  * [String functions](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#string-functions)
+  * [Markup reference](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#markup-reference)
+  * [Special variables](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#special-variables)
+  * [Game-specific special variables](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#game-specific-special-variables)
+
+* [Questions and examples](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#questions-and-examples)
+
+# Reference
+
+## Expressions
+
+Whenever you see Telesto refer to an expression, that means that the result of the expression and the expression itself will be considered a mathematical expression, and its result will be evaluted. For example, the result of a numeric expression like 2+2 would be 4. Telesto will parse a numeric expression of virtually any complexity, and you can refer to some special variables in the expression as well.
+
+## Arithmetic operations
+
+```
+^ = power
+% = remainder (for modulo, see numeric function mod)
+: = division
+/ = division
+* = multiplication
++ = addition
+- = substraction
+```
+
+## Logical operators
+
+Results of these operators are numeric; 1 for true, 0 for false.
+
+```
+> = greater than
+≥ = greater or equal than
+< = less than
+≤ = less or equal than
+= = equal
+≠ = not equal
+```
+
+## Numeric constants
+
+```
+pi = 3.1415...
+pi2 = 6.2831... (pi * 2)
+pi05 = 1.5707... (pi / 2)
+pi025 = 0.7853... (pi / 4)
+pi0125 = 0.3926... (pi / 8)
+pitorad = 57.2957... (for radian/degree conversions)
+piofrad = 0.0174... (for radian/degree conversions)
+e = 2.7182... (base of the natural logarithm)
+phi = 1.6180... (golden ratio)
+major = 0.6180... (fibonacci ratio to next value)
+minor = 0.3819... (fibonacci ratio to second next value)
+```
+
+## Mathematical functions
+
+```
+abs(x) = absolute value of x
+cos(x) = cosine of x
+cosh(x) = hyperbolic cosine of x
+arccos(x) = arccosine of x
+cosec(x) = cosecant of x
+sin(x) = sine of x
+sinh(x) = hyperbolic sine of x
+arcsin(x) = arcsine of x
+sec(x) = secant of x
+tan(x) = tangent of x
+tanh(x) = hyperbolic tangent of x
+arctan(x) = arctangent of x
+arctan2(x, y) = arctangent of x and y
+cotan(x) = cotangent of x
+distance(x1, y1, x2, y2) = distance between the two given points
+radtodeg(x) = converts radians to degrees
+degtorad(x) = converts degrees to radians
+max(...) = the largest of the specified numbers
+min(...) = the smallest of the specified numbers
+random(x, y) = random integer that is greater or equal to x, and less than y (x >= ... < y)
+sqrt(x) = square root of x
+root(x, y) = the yth root of x (root(25, 2) = square root of 25, root(125, 3) = cube root of 125)
+rem(x, y) = remainder of the division of x and y (IEEE standard remainder, not the same thing as modulus)
+pow(x, y) = x to the power of y
+exp(x) = e to the power of x
+log(x) = natural (base e) logarithm of x
+log(x, y) = base y logarithm of x
+round(x) = rounds x to the nearest integer
+round(x, y) = rounds x with y decimals
+floor(x) = rounds down the previous integer
+ceiling(x) = rounds up the next integer
+sign(x) = returns the sign of x (-1 = x is negative, 0 = x is zero, 1 = x is positive)
+hex2dec(x) = converts a base16 (hex) number to base10 (decimal)
+hex2float(x) = converts a base16 (hex) number to a single-precision floating point number
+hex2double(x) = converts a base16 (hex) number to a double-precision floating point number
+or(...) = returns 1 if any of the specified numbers is other than zero, 0 if not
+and(...) = returns 1 if all of the specified numbers are other than zero, 0 if not
+if(x,y,z) = returns y if x is non-zero, z if x is zero (for example, if (2>3,4,5) would return 5
+mod(x, y) = modulus of x divided by y
+```
+
+## Special variables
+
+Telesto generates some special variables, which can be used in your expressions. The list is as follows:
+
+```
+_systemtime = UNIX timestamp of the current system time
+_systemtimems = UNIX timestamp of the current system time in milliseconds
+```
+
+## Final Fantasy XIV specific special variables
+
+```
+_ffxiventity = A special array-type variable that represents all currently known entities in the game world
+```
+
+Special variable _ffxiventity can be addressed through several methods:
+
+```
+_ffxiventity[Titan] = actor with the given name in the combatant list (returns the first one found, if multiple exist)
+_ffxiventity[1234ABCD] = actor with the given ID in the combatant list
+```
+
+Properties available _ffxiventity:
+
+```
+name = Name of the actor
+job = Current job as a three letter acronym (AST, CUL, MIN, SMN, etc)
+jobid = Numeric (internal ingame) representation of the current job
+currenthp, currentmp, currentcp, currentgp = Current HP, MP, CP, and GP
+maxhp, maxmp, maxcp, maxgp = Maximum HP, MP, CP, and GP
+level = Level of the actor
+x, y, and z = Position information of the actor
+id = Hexadecimal ID of the actor
+heading = Heading of the entity in radians (South 0, North ±PI)
+targetid = Hexadecimal ID of the actor currently selected as target (0 is there is no target selected)
+casttargetid = Hexadecimal ID of the actor the current cast is targetting (0 is there is no cast in progress)
+distance = Distance from the main combatant (you) to the entity
+role = Role of the actor ("Tank", "Healer", "DPS", "Crafter", "Gatherer", or blank if not available)
+```
