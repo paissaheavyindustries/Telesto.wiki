@@ -312,6 +312,12 @@ Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "na
 
 ## Waymark
 
+Draws a cheap knockoff waymark. Properties:
+
+`position`: Location of the waymark (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+
+Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow3", "type": "waymark", "g": "1", "expiresin": "5000000", "position": { "coords": "world", "x": "34", "y": "65.9", "z": "-118" } } }`
+
 # Coordinate specification
 
 Doodles can have one or multiple coordinate definitions to them, and they can refer to positions on the screen, the world, in-game objects, etc. The coordinate specification is as follows:
