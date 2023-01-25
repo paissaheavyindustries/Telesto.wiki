@@ -211,7 +211,7 @@ Enables a doodle to be rendered. Doodles are a feature that allows you to draw t
 
 Disables a single doodle. Properties:
 
-`name`: Name of the doodle to disable
+`name`: Name of the doodle to disable  
 
 Example: `{ "version": 1, "id": 123456, "type": "DisableDoodle", "payload": { "name": "meow3" } }`
 
@@ -219,7 +219,7 @@ Example: `{ "version": 1, "id": 123456, "type": "DisableDoodle", "payload": { "n
 
 Disables multiple doodles by matching their IDs with the supplied regex. Properties:
 
-`regex`: Pattern specifying doodles to disable
+`regex`: Pattern specifying doodles to disable  
 
 Example: `{ "version": 1, "id": 123456, "type": "DisableDoodleRegex", "payload": { "regex": "meow.*" } }`
 
@@ -247,10 +247,10 @@ Available doodle types are as follows:
 
 Draws a dynamically scaling arrow from one point to another. Properties:
 
-`thickness`: Line thickness, 3 by default if omitted (supports numeric expressions)
-`from`: Start point of the arrow (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)
-`to`: End point of the arrow, where it will be pointing (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)
-`system`: Which coordinate system the arrow should be placed in, `screen` (default) or `world`
+`thickness`: Line thickness, 3 by default if omitted (supports numeric expressions)  
+`from`: Start point of the arrow (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+`to`: End point of the arrow, where it will be pointing (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+`system`: Which coordinate system the arrow should be placed in, `screen` (default) or `world`  
 
 Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow2", "type": "arrow", "r": "1", "g": "1", "expiresin": "5000000", "thickness": "10", "system": "world", "from": { "coords": "entity", "name": "Summoning Bell" }, "to": { "coords": "waymark", "name": "4" } } }`
 
@@ -258,12 +258,12 @@ Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "na
 
 Draws a beam from one point to another. Properties:
 
-`thickness`: Line thickness, 3 by default if omitted (supports numeric expressions)
-`width`: Width of the beam, 1 by default if omitted (supports numeric expressions)
-`length`: Length of the beam, 1 by default if omitted, if negative then the beam will end at the target point instead of going through (supports numeric expressions)
-`from`: Start point of the beam (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)
-`at`: Target of the beam, where it will be firing (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)
-`system`: Which coordinate system the arrow should be placed in, `screen` (default) or `world`
+`thickness`: Line thickness, 3 by default if omitted (supports numeric expressions)  
+`width`: Width of the beam, 1 by default if omitted (supports numeric expressions)  
+`length`: Length of the beam, 1 by default if omitted, if negative then the beam will end at the target point instead of going through (supports numeric expressions)  
+`from`: Start point of the beam (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+`at`: Target of the beam, where it will be firing (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+`system`: Which coordinate system the arrow should be placed in, `screen` (default) or `world`  
 
 Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow2", "type": "beam", "r": "1", "g": "1", "expiresin": "5000000", "thickness": "3", "width": "3", "length": "100", "system": "world", "from": { "coords": "entity", "name": "Summoning Bell" }, "at": { "coords": "waymark", "name": "4" } } }`
 
@@ -271,11 +271,11 @@ Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "na
 
 Draws a circle, simple enough. Properties:
 
-`thickness`: Line thickness, 1 by default if omitted (supports numeric expressions)
-`radius`: Radius of the circle, 10 by default if omitted (supports numeric expressions)
-`filled`: Specifies whether the circle is filled (`true`) or not (`false`, default value)
-`position`: Center point of the circle (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)
-`system`: Which coordinate system the arrow should be placed in, `screen` (default) or `world`
+`thickness`: Line thickness, 1 by default if omitted (supports numeric expressions)  
+`radius`: Radius of the circle, 10 by default if omitted (supports numeric expressions)  
+`filled`: Specifies whether the circle is filled (`true`) or not (`false`, default value)  
+`position`: Center point of the circle (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+`system`: Which coordinate system the arrow should be placed in, `screen` (default) or `world`  
 
 Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow3", "type": "circle", "r": "1", "g": "1", "expiresin": "1000000", "radius": "20", "system": "world", "position": { "coords": "entity", "name": "Market Board" } } }`
 
