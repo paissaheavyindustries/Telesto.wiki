@@ -13,7 +13,7 @@ Current documentation version: v0.9.8.1
   * [Special variables](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#special-variables)
   * [Final Fantasy XIV specific special variables](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#final-fantasy-xiv-specific-special-variables)
 
-* [Questions and examples](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#questions-and-examples)
+* [Telegram specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#telegram-specification)
 
 # Reference
 
@@ -145,3 +145,26 @@ casttargetid = Hexadecimal ID of the actor the current cast is targetting (0 is 
 distance = Distance from the main combatant (you) to the entity
 role = Role of the actor ("Tank", "Healer", "DPS", "Crafter", "Gatherer", or blank if not available)
 ```
+
+# Telegram specification
+
+Telesto telegrams are JSON, and the general form is `{ "version": 1, "id": x, "type": y, "payload": z }`, where:
+
+* x is a numeric identifier for the telegram (not currently in use, may be used later in replies)
+* y is the telegram type
+* z is the payload relevant to the telegram (telegrams have their own individual payload specifications)
+
+# Coordinate specification
+
+Coordinates can refer to positions on the screen, the world, in-game objects, etc. The coordinate specification is as follows:
+
+## Referring to a position in screen space
+
+Properties:
+
+`x`: Position from the left of the screen
+`y`: Position from the top of the screen
+
+`{ "coords": "screen", "x": "200", "y": "100" }`
+
+# Doodle specification
