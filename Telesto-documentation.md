@@ -248,6 +248,7 @@ Available doodle types are as follows:
 Draws a dynamically scaling arrow from one point to another. Properties:
 
 `thickness`: Line thickness, 3 by default if omitted (supports numeric expressions)
+`from`: Start point of the arrow (refer to coordinate definition for more details)
 
 ## Beam
 
