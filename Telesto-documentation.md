@@ -245,6 +245,10 @@ Available doodle types are as follows:
 
 ## Arrow
 
+Draws a dynamically scaling arrow from one point to another. Properties:
+
+`thickness`: Line thickness, 3 by default if omitted (supports numeric expressions)
+
 ## Beam
 
 ## Circle
@@ -265,8 +269,8 @@ Doodles can have one or multiple coordinate definitions to them, and they can re
 
 Properties:
 
-`x`: Position from the left of the screen  
-`y`: Position from the top of the screen  
+`x`: Position from the left of the screen (supports numeric expressions)  
+`y`: Position from the top of the screen (supports numeric expressions)  
 
 Example: `{ "coords": "screen", "x": "200", "y": "100" }`
 
@@ -274,9 +278,9 @@ Example: `{ "coords": "screen", "x": "200", "y": "100" }`
 
 Properties:
 
-`x`: Position on the x plane (what you might generally understand as left/right)  
-`y`: Position on the y plane (what you might generally understand as up/down)  
-`z`: Position on the z plane (what you might generally understand as forward/backward)  
+`x`: Position on the x plane, what you might generally understand as left/right (supports numeric expressions)  
+`y`: Position on the y plane, what you might generally understand as up/down (supports numeric expressions)  
+`z`: Position on the z plane, what you might generally understand as forward/backward (supports numeric expressions)  
 
 Example: `{ "coords": "world", "x": "34", "y": "65.9", "z": "-118" }`
 
