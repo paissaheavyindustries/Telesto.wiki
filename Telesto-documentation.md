@@ -163,31 +163,37 @@ These are the telegrams currently available in Telesto:
 
 ### PrintMessage
 
-Prints a message in chat log.
+Prints a message in chat log. Properties:
+
+`message`: Message to print
 
 Example: `{ "version": 1, "id": 123456, "type": "PrintMessage", "payload": { "message": "hello world" } }`
 
 ### PrintError`
 
-Prints an error message in chat log.
+Prints an error message in chat log. Properties:
+
+`message`: Message to print
 
 Example: `{ "version": 1, "id": 123456, "type": "PrintError", "payload": { "message": "hello world" } }`
 
 ### ExecuteCommand
 
-Executes an ingame command.
+Executes an ingame command. Properties:
+
+`command`: Command to execute ingame
 
 Example: `{ "version": 1, "id": 123456, "type": "ExecuteCommand", "payload": { "command": "/mk attack1 <1>" } }`
 
 ### OpenMap
 
-Opens a map and sets a flag marker. `coords` can be either `world` for ingame coords or `raw` for raw map coordinates.
+Opens a map and sets a flag marker.  `coords` can be either `world` for ingame coords or `raw` for raw map coordinates.
 
 Example: `{ "version": 1, "id": 123456, "type": "OpenMap", "payload": { "territory": 160, "map": 108, "coords": "world", "x": 12, "y": 12 } }`
 
 ### Bundle
 
-A bundle of telegrams.
+A bundle of telegrams. The payload is simply a JSON array of telegrams.
 
 Example: `{ "version": 1, "id": 123456, "type": "Bundle", "payload": [ { "id": 123456, "type": "PrintMessage", "payload": { "message": "hello world" } }, { "id": 123456, "type": "ExecuteCommand", "payload": { "command": "/mk attack1 <1>" } } ] }`
 
@@ -197,13 +203,17 @@ Enables a doodle to be rendered. Doodles are a feature that allows you to draw t
 
 ### DisableDoodle
 
-Disables a single doodle.
+Disables a single doodle. Properties:
+
+`name`: Name of the doodle to disable
 
 Example: `{ "version": 1, "id": 123456, "type": "DisableDoodle", "payload": { "name": "meow3" } }`
 
 ### DisableDoodleRegex
 
-Disables multiple doodles by matching their IDs with the supplied regex.
+Disables multiple doodles by matching their IDs with the supplied regex. Properties:
+
+`regex`: Pattern specifying doodles to disable
 
 Example: `{ "version": 1, "id": 123456, "type": "DisableDoodleRegex", "payload": { "regex": "meow.*" } }`
 
@@ -220,7 +230,7 @@ Properties:
 `x`: Position from the left of the screen  
 `y`: Position from the top of the screen  
 
-`{ "coords": "screen", "x": "200", "y": "100" }`
+Example: `{ "coords": "screen", "x": "200", "y": "100" }`
 
 ### Referring to a position in game world
 
@@ -230,7 +240,7 @@ Properties:
 `y`: Position on the y plane (what you might generally understand as up/down)  
 `z`: Position on the z plane (what you might generally understand as forward/backward)  
 
-`{ "coords": "world", "x": "34", "y": "65.9", "z": "-118" }`
+Example: `{ "coords": "world", "x": "34", "y": "65.9", "z": "-118" }`
 
 ### Referring to an ingame entity
 
@@ -239,8 +249,8 @@ Properties:
 `id`: Hexadecimal ID of the entity  
 `name`: Name of the entity (returns the first one found, if multiple exist)  
 
-`{ "coords": "entity", "id": "1234ABFD" }`  
-`{ "coords": "entity", "name": "Summoning Bell" }`  
+Example: `{ "coords": "entity", "id": "1234ABFD" }`  
+Example: `{ "coords": "entity", "name": "Summoning Bell" }`  
 
 ### Referring to another doodle
 
@@ -248,8 +258,8 @@ Properties:
 
 `name`: Name of the doodle; if the doodle has multiple coordinates, you can specify which one by using `name/coordinate name`  
 
-`{ "coords": "doodle", "name": "My cute waymark doodle" }`  
-`{ "coords": "doodle", "name": "My cute line doodle/start" }`  
+Example: `{ "coords": "doodle", "name": "My cute waymark doodle" }`  
+Example: `{ "coords": "doodle", "name": "My cute line doodle/start" }`  
 
 ### Referring to an ingame waymark
 
@@ -257,4 +267,4 @@ Properties:
 
 `name`: Name of the waymark (any of the following: A, B, C, D, 1, 2, 3, 4)  
 
-`{ "coords": "waymark", "name": "A" }`  
+Example: `{ "coords": "waymark", "name": "A" }`  
