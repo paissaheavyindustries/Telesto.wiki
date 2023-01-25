@@ -167,4 +167,24 @@ Properties:
 
 `{ "coords": "screen", "x": "200", "y": "100" }`
 
+## Referring to a position in game world
+
+Properties:
+
+`x`: Position on the x plane (what you might generally understand as left/right)  
+`y`: Position on the y plane (what you might generally understand as up/down)  
+`z`: Position on the z plane (what you might generally understand as forward/backward)  
+
+`{ "coords": "world", "x": "34", "y": "65.9", "z": "-118" }`
+
+## Referring to an ingame entity
+
+Properties:
+
+`id`: Hexadecimal ID of the entity  
+`name`: Name of the entity (returns the first one found, if multiple exist)  
+
+`{ "coords": "entity", "id": "1234ABFD" }`  
+`{ "coords": "entity", "name": "Summoning Bell" }`  
+
 # Doodle specification
