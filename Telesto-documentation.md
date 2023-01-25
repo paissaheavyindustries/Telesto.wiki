@@ -11,7 +11,7 @@ Current documentation version: v0.9.8.1
   * [Numeric constants](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#numeric-constants)
   * [Mathematical functions](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#mathematical-functions)
   * [Special variables](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#special-variables)
-  * [Game-specific special variables](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#game-specific-special-variables)
+  * [Final Fantasy XIV specific special variables](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#final-fantasy-xiv-specific-special-variables)
 
 * [Questions and examples](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#questions-and-examples)
 
