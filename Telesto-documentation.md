@@ -14,8 +14,9 @@ Current documentation version: v0.9.8.1
   * [Final Fantasy XIV specific special variables](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#final-fantasy-xiv-specific-special-variables)
 
 * [Telegram specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#telegram-specification)
-* [Coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification)
+
 * [Doodle specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#doodle-specification)
+  * [Coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification)
 
 # Reference
 
@@ -156,7 +157,9 @@ Telesto telegrams are JSON, and the general form is `{ "version": 1, "id": x, "t
 * y is the telegram type
 * z is the payload relevant to the telegram (telegrams have their own individual payload specifications)
 
-# Coordinate specification
+# Doodle specification
+
+## Coordinate specification
 
 Coordinates can refer to positions on the screen, the world, in-game objects, etc. The coordinate specification is as follows:
 
@@ -205,5 +208,3 @@ Properties:
 `name`: Name of the waymark (any of the following: A, B, C, D, 1, 2, 3, 4)  
 
 `{ "coords": "waymark", "name": "A" }`  
-
-# Doodle specification
