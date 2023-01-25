@@ -187,4 +187,21 @@ Properties:
 `{ "coords": "entity", "id": "1234ABFD" }`  
 `{ "coords": "entity", "name": "Summoning Bell" }`  
 
+## Referring to another doodle
+
+Properties:
+
+`name`: Name of the doodle; if the doodle has multiple coordinates, you can specify which one by using `name/coordinate name`  
+
+`{ "coords": "doodle", "name": "My cute waymark doodle" }`  
+`{ "coords": "doodle", "name": "My cute line doodle/start" }`  
+
+## Referring to an ingame waymark
+
+Properties:
+
+`name`: Name of the waymark (any of the following: A, B, C, D, 1, 2, 3, 4)  
+
+`{ "coords": "waymark", "name": "A" }`  
+
 # Doodle specification
