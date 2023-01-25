@@ -10,6 +10,13 @@ The plugin starts listening to JSON payloads on HTTP POST on a specific port, an
 
 You will find the plugin in my Dalamud plugin repository at https://github.com/paissaheavyindustries/Dalamud-Repo! Follow the instructions there on how to use the repository.
 
+## In-game usage and configuration
+
+* Type `/telesto` to open the configuration UI
+* General settings
+  * "Start endpoint on launch" controls whether the HTTP endpoint is available when the plugin loads or not
+  * "HTTP POST endpoint" is the HTTP endpoint
+
 ## Documentation
 
 For documentation on how to interact with Telesto, please head over to [[Telesto documentation]].
