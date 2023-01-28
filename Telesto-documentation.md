@@ -226,9 +226,9 @@ Example: `{ "version": 1, "id": 123456, "type": "DisableDoodleRegex", "payload":
 
 Subscribes to memory change notifications, which are delivered to a HTTP endpoint. Properties:
 
-`id`: Friendly unique name for the subscription, specifying a name in use will overwrite the subscription
-`type`: Type of the subscription, currently limited to `hp` for HP change notifications, and `trid` for transformation ID notifications.
-`endpoint`: HTTP endpoint to which notifications would be delivered.
+`id`: Friendly unique name for the subscription, specifying a name in use will overwrite the subscription  
+`type`: Type of the subscription, currently limited to `hp` for HP change notifications, and `trid` for transformation ID notifications.  
+`endpoint`: HTTP endpoint to which notifications would be delivered.  
 
 Example: `{ "version": 1, "id": 123456, "type": "Subscribe", "payload": { "id": "mythings", "type": "hp", "endpoint": "http://localhost:51423/" } }`
 
@@ -240,7 +240,7 @@ Notifications delivered to the HTTP endpoint would then be formatted like this:
 
 Unsubscribes from a memory change notification. Properties:
 
-`id`: Friendly unique name for the subscription
+`id`: Friendly unique name for the subscription  
 
 Example: `{ "version": 1, "id": 123456, "type": "Unsubscribe", "payload": { "id": "mythings" } }`
 
