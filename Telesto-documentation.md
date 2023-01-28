@@ -1,6 +1,6 @@
 This page includes documentation and examples on how to use Telesto, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some features and properties may not be available at all on older versions.
 
-Current documentation version: v0.9.8.1
+Current documentation version: v0.9.8.2
 
 # Table of Contents
 
@@ -221,6 +221,28 @@ Disables multiple doodles by matching their IDs with the supplied regex. Propert
 `regex`: Pattern specifying doodles to disable  
 
 Example: `{ "version": 1, "id": 123456, "type": "DisableDoodleRegex", "payload": { "regex": "meow.*" } }`
+
+### Subscribe
+
+Subscribes to memory change notifications, which are delivered to a HTTP endpoint. Properties:
+
+`id`: Friendly unique name for the subscription, specifying a name in use will overwrite the subscription
+`type`: Type of the subscription, currently limited to `hp` for HP change notifications, and `trid` for transformation ID notifications.
+`endpoint`: HTTP endpoint to which notifications would be delivered.
+
+Example: `{ "version": 1, "id": 123456, "type": "Subscribe", "payload": { "id": "mythings", "type": "hp", "endpoint": "http://localhost:51423/" } }`
+
+Notifications delivered to the HTTP endpoint would then be formatted like this:
+
+`{"version":1,"id":1,"notificationid":"mythings","notificationtype":"hp","payload":{"objectid":"40001D88","name":"Evil Dreamer","oldvalue":"94557","newvalue":"89330"}}`
+
+### Unsubscribe
+
+Unsubscribes from a memory change notification. Properties:
+
+`id`: Friendly unique name for the subscription
+
+Example: `{ "version": 1, "id": 123456, "type": "Unsubscribe", "payload": { "id": "mythings" } }`
 
 # Doodle specification
 
