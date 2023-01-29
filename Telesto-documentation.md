@@ -1,6 +1,6 @@
 This page includes documentation and examples on how to use Telesto, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some features and properties may not be available at all on older versions.
 
-Current documentation version: v0.9.8.2
+Current documentation version: v0.9.8.3
 
 # Table of Contents
 
@@ -224,13 +224,19 @@ Example: `{ "version": 1, "id": 123456, "type": "DisableDoodleRegex", "payload":
 
 ### Subscribe
 
-Subscribes to memory change notifications, which are delivered to a HTTP endpoint. Properties:
+Subscribes to notifications, which are delivered to a HTTP endpoint. Properties:
 
 `id`: Friendly unique name for the subscription, specifying a name in use will overwrite the subscription  
-`type`: Type of the subscription, currently limited to `hp` for HP change notifications, and `trid` for transformation ID notifications.  
+`type`: Type of the subscription, currently only `memory` is available for monitoring memory changes  
 `endpoint`: HTTP endpoint to which notifications would be delivered.  
 
-Example: `{ "version": 1, "id": 123456, "type": "Subscribe", "payload": { "id": "mythings", "type": "hp", "endpoint": "http://localhost:51423/" } }`
+Properties relevant for `memory` type:
+
+`start`: Start address of the block to monitor (to get the GameObject's base address, you can use `${_addr[GameObject]}`), supports numeric expressions
+`length`: Length of the block to monitor in bytes, supports numeric expressions
+`representation`: Representation in which notifications are delivered. If not specified, defaults to a unsigned numeric type for that length, or string otherwise. Valid types are: `bool`, `byte`, `char`, `double`, `short`, `int`, `long`, `float`, `ushort`, `uint`, `ulong`, and `string`
+
+Example: `{ "version": 1, "id": 123456, "type": "Subscribe", "payload": { "id": "partysynergy", "type": "memory", "endpoint": "http://localhost:51423/", "start": "${_addr[GameObject]}+452", "length": "4" } }`
 
 Notifications delivered to the HTTP endpoint would then be formatted like this:
 
