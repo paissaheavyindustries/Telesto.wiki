@@ -115,6 +115,8 @@ Telesto generates some special variables, which can be used in your expressions.
 ```
 _systemtime = UNIX timestamp of the current system time
 _systemtimems = UNIX timestamp of the current system time in milliseconds
+_sin[x] = Samples a sine wave generated at the given frequency (x hz), range is -1 ... +1
+_cos[x] = Samples a cosine wave generated at the given frequency (x hz), range is -1 ... +1
 ```
 
 ## Final Fantasy XIV specific special variables
