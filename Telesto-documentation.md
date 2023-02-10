@@ -351,9 +351,9 @@ Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "na
 
 Draws a image from game resources. Properties:
 
-`icon`: Numeric ID of the ingame resource to display
-`width`: Width of the image, 100% by default (supports numeric expressions, but also percentage sizes like `50%`)
-`height`: Height of the image, 100% by default (supports numeric expressions, but also percentage sizes like `50%`)
+`icon`: Numeric ID of the ingame resource to display  
+`width`: Width of the image, 100% by default (supports numeric expressions, but also percentage sizes like `50%`)  
+`height`: Height of the image, 100% by default (supports numeric expressions, but also percentage sizes like `50%`)  
 `halign`: Horizontal alignment of the image; possible values are `near`/`left` (default), `middle`/`center`, and `far`/`right`  
 `valign`: Vertical alignment of the image; possible values are `near`/`top` (default), `middle`/`center`, and `far`/`bottom`  
 
