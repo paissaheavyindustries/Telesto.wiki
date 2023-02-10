@@ -1,6 +1,6 @@
 This page includes documentation and examples on how to use Telesto, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some features and properties may not be available at all on older versions.
 
-Current documentation version: v0.9.8.3
+Current documentation version: v0.9.8.4
 
 # Table of Contents
 
@@ -333,7 +333,9 @@ Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "na
 Draws a text string. Properties:
 
 `position`: Top left position of the text, top left aligned (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
-`size`: Size of the text, 10 by default if omitted (supports numeric expressions)
+`size`: Size of the text, 10 by default if omitted (supports numeric expressions)  
+`halign`: Horizontal alignment of the text; possible values are `near`/`left` (default), `middle`/`center`, and `far`/`right`  
+`valign`: Vertical alignment of the text; possible values are `near`/`top` (default), `middle`/`center`, and `far`/`bottom`  
 
 Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow2", "type": "text", "r": "1", "g": "1", "expiresin": "1000000", "text": "HELLO WORLD!", "size": "20", "position": { "coords": "entity", "name": "Market Board" } } }`
 
@@ -344,6 +346,18 @@ Draws a cheap knockoff waymark. Properties:
 `position`: Location of the waymark (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
 
 Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow3", "type": "waymark", "g": "1", "expiresin": "5000000", "position": { "coords": "world", "x": "34", "y": "65.9", "z": "-118" } } }`
+
+## Image
+
+Draws a image from game resources. Properties:
+
+`icon`: Numeric ID of the ingame resource to display
+`width`: Width of the image, 100% by default (supports numeric expressions, but also percentage sizes like `50%`)
+`height`: Height of the image, 100% by default (supports numeric expressions, but also percentage sizes like `50%`)
+`halign`: Horizontal alignment of the image; possible values are `near`/`left` (default), `middle`/`center`, and `far`/`right`  
+`valign`: Vertical alignment of the image; possible values are `near`/`top` (default), `middle`/`center`, and `far`/`bottom`  
+
+Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow1", "type": "image", "expiresin": "1000000", "halign": "center", "valign": "center", "icon": "66322", "position": { "coords": "entity", "name": "Market Board" } } }`
 
 # Coordinate specification
 
@@ -367,6 +381,18 @@ Properties:
 `z`: Position on the z plane, what you might generally understand as forward/backward (supports numeric expressions)  
 
 Example: `{ "coords": "world", "x": "34", "y": "65.9", "z": "-118" }`
+
+## Offsetting
+
+Offsetting can be helpful when attaching something to an entity, but you want to draw something a little away from it.
+
+Properties:
+
+`offsetx`: Offset on the x plane, what you might generally understand as left/right (supports numeric expressions)  
+`offsety`: Offset on the y plane, what you might generally understand as up/down (supports numeric expressions)  
+`offsetz`: Offset on the z plane, what you might generally understand as forward/backward (supports numeric expressions)  
+
+Example: `{ "coords": "entity", "name": "Market Board", "offsetx": "(2+${_sin[0.2]})*cos(${_systemtimems}/1000)" }`
 
 ## Referring to an ingame entity
 
