@@ -361,6 +361,31 @@ Draws a image from game resources. Properties:
 
 Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow1", "type": "image", "expiresin": "1000000", "halign": "center", "valign": "center", "icon": "66322", "position": { "coords": "entity", "name": "Market Board" } } }`
 
+## Donut
+
+Draws a donut shape (aka Lunar Dynamo) around a point. Properties:
+
+`innerradius`: Distance from the center to the inner edge of the donut, 10 by default if omitted (supports numeric expressions)  
+`outerradius`: Distance from the center to the outer edge of the donut, 15 by default if omitted (supports numeric expressions)  
+`thickness`: Line thickness, 1 by default if omitted (supports numeric expressions)  
+`filled`: Specifies whether the donut is filled (`true`) or not (`false`, default value)  
+`position`: Center point of the donut (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+
+Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow3", "type": "donut", "r": "1", "g": "1", "expiresin": "1000000", "outerradius": "15", "thickness": "2", "filled": "true", "innerradius": "10", "system": "world", "position": { "coords": "entity", "name": "Player Name" } }`
+
+## Cone
+
+Draws a cone from a point at a specific angle. Properties:
+
+`radius`: Radius of the cone from the center, 10 by default if omitted (supports numeric expressions)  
+`thickness`: Line thickness, 1 by default if omitted (supports numeric expressions)  
+`angle`: Angle, or width, of the cone in radians, PI/2 by default if omitted (supports numeric expressions)  
+`heading`: Heading of the cone in radians, 0 by default if omitted (supports numeric expressions)  
+`filled`: Specifies whether the cone is filled (`true`) or not (`false`, default value)  
+`position`: Center point of the cone (refer to [coordinate specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#coordinate-specification) for more details)  
+
+Example: `{ "version": 1, "id": 123456, "type": "EnableDoodle", "payload": { "name": "meow3", "type": "cone", "r": "1", "g": "1", "expiresin": "1000000", "radius": "15", "thickness": "2", "angle": "pi025", "heading": "${_ffxiventity[Player Name].heading}", "filled": "true", "system": "world", "position": { "coords": "entity", "name": "Player Name" } } }`
+
 # Coordinate specification
 
 Doodles can have one or multiple coordinate definitions to them, and they can refer to positions on the screen, the world, in-game objects, etc. The coordinate specification is as follows:
