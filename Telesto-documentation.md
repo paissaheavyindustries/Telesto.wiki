@@ -117,11 +117,14 @@ _systemtime = UNIX timestamp of the current system time
 _systemtimems = UNIX timestamp of the current system time in milliseconds
 _sin[x] = Samples a sine wave generated at the given frequency (x hz), range is -1 ... +1
 _cos[x] = Samples a cosine wave generated at the given frequency (x hz), range is -1 ... +1
+_screenwidth = Width of the game screen
+_screenheight = Height of the game screen
 ```
 
 ## Final Fantasy XIV specific special variables
 
 ```
+_ffxivplayer = Name of the currently logged in player
 _ffxiventity = A special array-type variable that represents all currently known entities in the game world
 ```
 
@@ -251,6 +254,15 @@ Unsubscribes from a memory change notification. Properties:
 `id`: Friendly unique name for the subscription  
 
 Example: `{ "version": 1, "id": 123456, "type": "Unsubscribe", "payload": { "id": "mythings" } }`
+
+### Macro
+
+Executes an in-game macro. Properties:
+
+`id`: ID number of the macro (0-99)
+`shared`: Whether referring to a personal or shared macro, defaults to `false` (= personal macro)
+
+Example: `{ "version": 1, "id": 123456, "type": "Macro", "payload": { "shared": "true", "id": "99" } }`
 
 # Doodle specification
 
