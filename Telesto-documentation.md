@@ -259,7 +259,7 @@ Example: `{ "version": 1, "id": 123456, "type": "Unsubscribe", "payload": { "id"
 
 Executes an in-game macro. Properties:
 
-`id`: ID number of the macro (0-99)
+`id`: ID number of the macro (0-99)  
 `shared`: Whether referring to a personal or shared macro, defaults to `false` (= personal macro)
 
 Example: `{ "version": 1, "id": 123456, "type": "Macro", "payload": { "shared": "true", "id": "99" } }`
@@ -273,6 +273,7 @@ Doodles are drawings you can place on the screen, either in screen space or in t
 `g`: Green component of the doodle's color, range from 0.0 to 1.0, default is 0 if omitted (supports numeric expressions)  
 `b`: Blue component of the doodle's color, range from 0.0 to 1.0, default is 0 if omitted (supports numeric expressions)  
 `a`: Alpha component (opacity) of the doodle's color, range from 0.0 to 1.0, default is 1 if omitted (supports numeric expressions)  
+`notifyonexpiry`: An optional remote endpoint to which a notification will be sent when the doodle expires for any reason
 `expiresin`: Number of milliseconds the doodle is alive, default is 5000 if omitted (also implies `expireson` = `timed` if specified)  
 `expireson`: Specifies different ways for the doodle to expire as a comma-separated list (for ex. `timed,ondeath,onwipe`):  
 
