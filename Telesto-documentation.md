@@ -279,7 +279,7 @@ If the form is submitted, data from relevant form elements will be collected int
 
 If the form is cancelled or closed, the following notification will be sent to the callback: `{"version":1,"id":0,"source":"FormCancel","response":{"_formid":"my_cool_form"}}`
 
-You can see that the `source` field is either `FormSubmit` or `FormCancel`, and the response contains all the data from the from in case it was a submission. In both cases, an internal ID `_formid` will be added which will relay the ID name of the form that was acted on.
+The `source` field in the notification is either `FormSubmit` or `FormCancel` depending on the action, and the response contains all the data from the form in case it was a submission. In both cases, an internal ID `_formid` will be added to the response data which will relay the ID name of the form that was acted on.
 
 Please refer to [Form element specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#form-element-specification) for more details on how to specify form elements.
 
