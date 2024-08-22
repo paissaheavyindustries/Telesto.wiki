@@ -507,7 +507,7 @@ Displays a clickable button on the form. Properties:
 
 Note that the clicked button will also report its id/value to the callback, allowing you to see which button was clicked.
 
-Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "label", "text": "It works!" }, { "type": "checkbox", "text": "I accept the terms and conditions", "id": "pact_with_satan" }, { "type": "button", "id": "bonk", "text": "Yippee!", "action": "Submit" } ] } }`
+Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "type": "button", "id": "bonk", "text": "Yippee!", "action": "Submit" } ] } }`
 
 ## Checkbox
 
@@ -515,7 +515,7 @@ Displays a checkbox on the form. Properties:
 
 `text`: Text to display on the checkbox  
 
-Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "label", "text": "It works!" }, { "type": "checkbox", "text": "I accept the terms and conditions", "id": "pact_with_satan" }, { "type": "button", "id": "bonk", "text": "Yippee!", "action": "Submit" } ] } }`
+Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "type": "checkbox", "text": "I accept the terms and conditions", "id": "pact_with_satan" } ] } }`
 
 ## Hidden
 
@@ -548,7 +548,7 @@ Displays a non-interactable text label on the form. Properties:
 
 `text`: Text in the input box  
 
-Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "label", "text": "It works!" }, { "type": "checkbox", "text": "I accept the terms and conditions", "id": "pact_with_satan" }, { "type": "button", "id": "bonk", "text": "Yippee!", "action": "Submit" } ] } }`
+Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "label", "text": "It works!" } ] } }`
 
 ## Layout
 
@@ -559,4 +559,4 @@ Allows for some additional layout manipulation on the form. Properties:
   `Break`: Adds an empty space  
   `Separator`: Adds a horizontal line separator  
 
-Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "label", "text": "It works!" }, { "type": "checkbox", "text": "I accept the terms and conditions", "id": "pact_with_satan" }, { "type": "button", "id": "bonk", "text": "Yippee!", "action": "Submit" } ] } }`
+Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "type": "layout", "id": "bonk", "action": "Separator" } ] } }`
