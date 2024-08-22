@@ -270,10 +270,10 @@ Example: `{ "version": 1, "id": 123456, "type": "Macro", "payload": { "shared": 
 
 Displays an in-game form for the user, allowing results to be submitted. Properties:
 
-`id`: ID name of the form (my_cool_form)
-`title`: Title of the form
-`callback`: Callback to which the results will be sent
-`elements`: An array of form elements
+`id`: ID name of the form (my_cool_form)  
+`title`: Title of the form  
+`callback`: Callback to which the results will be sent  
+`elements`: An array of form elements  
 
 Please refer to [Form element specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#form-element-specification) for more details on how to specify form elements.
 
@@ -480,8 +480,8 @@ Example: `{ "coords": "waymark", "name": "A" }`
 
 Forms comprise of several elements, some of which will report their value to the caller on form submission. There are several properties common to all form elements:
 
-`id`: ID name of the element unique to the form
-`value`: Default value for the element
-`type`: Type of the element
+`id`: ID name of the element unique to the form  
+`value`: Default value for the element  
+`type`: Type of the element  
 
 Available element types are as follows:
