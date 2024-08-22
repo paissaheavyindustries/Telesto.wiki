@@ -1,6 +1,6 @@
 This page includes documentation and examples on how to use Telesto, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some features and properties may not be available at all on older versions.
 
-Current documentation version: v0.9.8.4
+Current documentation version: v1.0.0.4
 
 # Table of Contents
 
@@ -16,6 +16,8 @@ Current documentation version: v0.9.8.4
 * [Telegram specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#telegram-specification)
 
 * [Doodle specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#doodle-specification)
+
+* [Form element specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#form-element-specification)
 
 # Reference
 
@@ -264,6 +266,19 @@ Executes an in-game macro. Properties:
 
 Example: `{ "version": 1, "id": 123456, "type": "Macro", "payload": { "shared": "true", "id": "99" } }`
 
+### Form
+
+Displays an in-game form for the user, allowing results to be submitted. Properties:
+
+`id`: ID name of the form (my_cool_form)
+`title`: Title of the form
+`callback`: Callback to which the results will be sent
+`elements`: An array of form elements
+
+Please refer to [Form element specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#form-element-specification) for more details on how to specify form elements.
+
+Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "label", "text": "It works!" }, { "type": "checkbox", "text": "I accept the terms and conditions", "id": "pact_with_satan" }, { "type": "button", "id": "bonk", "text": "Yippee!", "action": "Submit" } ] } }`
+
 # Doodle specification
 
 Doodles are drawings you can place on the screen, either in screen space or in the game world. There are several properties common to all doodles:
@@ -460,3 +475,13 @@ Properties:
 `name`: Name of the waymark (any of the following: A, B, C, D, 1, 2, 3, 4)  
 
 Example: `{ "coords": "waymark", "name": "A" }`  
+
+# Form element specification
+
+Forms comprise of several elements, some of which will report their value to the caller on form submission. There are several properties common to all form elements:
+
+`id`: ID name of the element unique to the form
+`value`: Default value for the element
+`type`: Type of the element
+
+Available element types are as follows:
