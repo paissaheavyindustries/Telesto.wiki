@@ -275,6 +275,12 @@ Displays an in-game form for the user, allowing results to be submitted. Propert
 `callback`: Callback to which the results will be sent  
 `elements`: An array of form elements  
 
+If the form is submitted, data from relevant form elements will be collected into a notification: `{"version":1,"id":0,"source":"FormSubmit","response":{"pact_with_satan":"True","bonk":null,"_formid":"my_cool_form"}}`
+
+If the form is cancelled or closed, the following notification will be sent to the callback: `{"version":1,"id":0,"source":"FormCancel","response":{"_formid":"my_cool_form"}}`
+
+You can see that the `source` field is either `FormSubmit` or `FormCancel`, and the response contains all the data from the from in case it was a submission. In both cases, an internal ID `_formid` will be added which will relay the ID name of the form that was acted on.
+
 Please refer to [Form element specification](https://github.com/paissaheavyindustries/Telesto/wiki/Telesto-documentation#form-element-specification) for more details on how to specify form elements.
 
 Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "label", "text": "It works!" }, { "type": "checkbox", "text": "I accept the terms and conditions", "id": "pact_with_satan" }, { "type": "button", "id": "bonk", "text": "Yippee!", "action": "Submit" } ] } }`
