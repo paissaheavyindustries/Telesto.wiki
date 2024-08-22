@@ -521,7 +521,7 @@ Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_c
 
 Embeds hidden data on the form, which will get reported to the callback on submission. This element has no special properties.
 
-Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "label", "text": "It works!" }, { "type": "checkbox", "text": "I accept the terms and conditions", "id": "pact_with_satan" }, { "type": "button", "id": "bonk", "text": "Yippee!", "action": "Submit" } ] } }`
+Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "my_secret_data", "type": "hidden", "text": "ssh dont let anyone see it" } ] } }`
 
 ## InputInt
 
@@ -531,7 +531,7 @@ Displays an integer selection on the form. Properties:
 `minvalue`: Minimum value allowed (0 by default)  
 `maxvalue`: Maximum value allowed (10 by default)  
 
-Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "label", "text": "It works!" }, { "type": "checkbox", "text": "I accept the terms and conditions", "id": "pact_with_satan" }, { "type": "button", "id": "bonk", "text": "Yippee!", "action": "Submit" } ] } }`
+Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "inputint", "text": "Awesomeness", "minvalue": "0", "maxvalue": "100" } ] } }`
 
 ## InputText
 
@@ -540,7 +540,7 @@ Displays a text entry box on the form. Properties:
 `text`: Text in the input box  
 `maxlength`: Maximum length allowed (256 by default)  
 
-Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "label", "text": "It works!" }, { "type": "checkbox", "text": "I accept the terms and conditions", "id": "pact_with_satan" }, { "type": "button", "id": "bonk", "text": "Yippee!", "action": "Submit" } ] } }`
+Example: `{ "version": 1, "id": 123456, "type": "Form", "payload": { "id": "my_cool_form", "title": "My very own cool form", "callback": "http://localhost:51423", "elements": [ { "id": "blah", "type": "inputtext", "text": "enter thine name brave adventurer" } ] } }`
 
 ## Label
 
